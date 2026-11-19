@@ -29,6 +29,16 @@ const serviceLinks = [
     desc: "Know what your business is worth",
   },
   {
+    name: "Business Development",
+    slug: "business-development",
+    desc: "Strategy, growth and new opportunities",
+  },
+  {
+    name: "Proposal Writing",
+    slug: "proposal-writing",
+    desc: "Business proposals and government RFPs",
+  },
+  {
     name: "QuickBooks Setup",
     slug: "quickbooks",
     desc: "ProAdvisor setup and training",

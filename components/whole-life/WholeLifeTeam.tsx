@@ -61,12 +61,12 @@ const team = [
     ],
   },
   {
-    name: "Himanshu Kalra",
+    name: "Rohan Chopra",
     role: "Certified Public Accountant",
     credential: "CPA",
     group: "Financial strategy",
     icon: BriefcaseBusiness,
-    photo: "/images/himanshu.png",
+    photo: "/images/rohan-chopra.png",
     accent: "#b3874d",
     tint: "#f5eee3",
     points: [

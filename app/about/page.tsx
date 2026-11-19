@@ -62,9 +62,9 @@ const SACHIT = {
   ],
 };
 
-const HIMANSHU = {
-  name: "Himanshu Kalra",
-  photo: "/images/himanshu.png",
+const ROHAN = {
+  name: "Rohan Chopra",
+  photo: "/images/rohan-chopra.png",
   role: "CPA Partner",
   cert: "CPA",
   certFull: "Certified Public Accountant",
@@ -571,7 +571,7 @@ export default function AboutPage() {
   <FounderCard person={PRAVEEN} index={0} />
 <FounderCard person={SACHIT} index={1} />
 <FounderCard person={SARIF} index={2} />
-<FounderCard person={HIMANSHU} index={3} />
+<FounderCard person={ROHAN} index={3} />
 <FounderCard person={VARDAN} index={4} />
 <FounderCard person={TUSHITA} index={5} />
 <FounderCard person={SAHIL} index={6} />
