@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import { Roboto } from "next/font/google";
 import Script from "next/script";
@@ -13,7 +14,6 @@ const roboto = Roboto({
   weight: ["400", "500", "700"],
 });
 
-
 export const metadata: Metadata = {
   metadataBase: new URL("https://cpa-dmv.com"),
 
@@ -23,7 +23,6 @@ export const metadata: Metadata = {
   },
   description:
     "Accounting, tax, bookkeeping, payroll, business advisory, counselling, conflict resolution and mediation services for clients across the United States.",
-
 
   openGraph: {
     type: "website",
@@ -41,15 +40,51 @@ export const metadata: Metadata = {
   },
 };
 
-
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={roboto.variable}>
       <body suppressHydrationWarning className="min-h-screen flex flex-col">
+
+        {/* Google Tag Manager - noscript fallback */}
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-KMRFFBLL"
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+            title="Google Tag Manager"
+          />
+        </noscript>
+
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
         <FloatingActionButton />
+
+        {/* Google Tag Manager */}
+        <Script
+          id="google-tag-manager"
+          strategy="afterInteractive"
+        >
+          {`
+            (function(w,d,s,l,i){
+              w[l]=w[l]||[];
+              w[l].push({
+                'gtm.start': new Date().getTime(),
+                event:'gtm.js'
+              });
+              var f=d.getElementsByTagName(s)[0],
+                  j=d.createElement(s),
+                  dl=l!='dataLayer'?'&l='+l:'';
+              j.async=true;
+              j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+              f.parentNode.insertBefore(j,f);
+            })(window,document,'script','dataLayer','GTM-KMRFFBLL');
+          `}
+        </Script>
+
         <Script id="remove-extension-hydration-attributes" strategy="beforeInteractive">
           {`(() => {
             const isExtensionError = (event) => {
