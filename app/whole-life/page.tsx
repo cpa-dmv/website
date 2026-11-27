@@ -16,6 +16,7 @@ import NewsletterFeature from "@/components/newsletter/NewsletterFeature";
 import ResearchpaperFeature from "@/components/researchpaper/ResearchpaperFeature";
 import WholeLifeTestimonials from "@/components/whole-life/WholeLifeTestimonials";
 import WholeLifeCounsellor from "@/components/whole-life/WholeLifeCounsellor";
+import WholeLifeOffers from "@/components/whole-life/WholeLifeOffers";
 
 export const metadata: Metadata = pageMetadata({
   path: WHOLE_LIFE_PATH,
@@ -30,19 +31,18 @@ export default function WholeLifePage() {
     <>
       <WholeLifeSchema />
       <WholeLifeHero />
+      <WholeLifeOffers />
       <WholeLifeTestimonials />
       <WholeLifeCounsellor />
       <WholeLifeTeam />
-      <WholeLifeCrossroads />
       <WholeLifeMarriageValue />
       <WholeLifePartnership />
       <WholeLifeBridePartnership />
-      <WholeLifeChallenges />
       <WholeLifeChildrenFuture />
-      <WholeLifeLongevity />
       <NewsletterFeature theme="whole-life" />
       <ResearchpaperFeature />
       <WholeLifePromise />
+      <WholeLifeCrossroads />
     </>
   );
 }
